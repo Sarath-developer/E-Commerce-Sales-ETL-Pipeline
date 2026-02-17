@@ -1,0 +1,5 @@
+2026-02-12 15:15:31,556 - INFO - ETL Process Started
+2026-02-12 15:15:31,737 - INFO - package: mysql.connector.plugins
+2026-02-12 15:15:31,738 - INFO - plugin_name: caching_sha2_password
+2026-02-12 15:15:31,738 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-02-12 15:15:31,751 - INFO - ETL Process Completed Successfully

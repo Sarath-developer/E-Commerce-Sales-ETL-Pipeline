@@ -1,0 +1,5 @@
+order_id,customer_id,order_date,product,category,quantity,price
+1001,C101,2024-01-01,Laptop,Electronics,1,50000
+1002,C102,2024-01-02,Phone,Electronics,2,20000
+1003,C103,2024-01-03,Shoes,Fashion,1,3000
+1004,C104,2024-01-04,Shirt,Fashion,3,1500
